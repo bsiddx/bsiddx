@@ -1,12 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 104" width="1200" height="104" role="img" aria-label="Animated Footer Banner">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 116" width="1200" height="116" role="img" aria-label="Animated Kinetic Aurora Footer">
   <defs>
-    <linearGradient id="footLine" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#27272A" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.85"/>
-      <stop offset="100%" stop-color="#27272A" stop-opacity="0"/>
+    <linearGradient id="footBeam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="1"/>
+      <stop offset="75%" stop-color="#C084FC" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#C084FC" stop-opacity="0"/>
     </linearGradient>
     <clipPath id="footClip">
-      <rect x="0" y="0" width="1200" height="104" rx="12"/>
+      <rect x="0" y="0" width="1200" height="116" rx="14"/>
     </clipPath>
   </defs>
   <style>
@@ -19,21 +20,34 @@
       0% { transform: translateX(-600px); }
       100% { transform: translateX(0px); }
     }
-    .w-a { animation: waveA 12s linear infinite; }
-    .w-b { animation: waveB 16s linear infinite; }
+    @keyframes waveC {
+      0% { transform: translateX(0px); }
+      100% { transform: translateX(-600px); }
+    }
+    @keyframes beamFoot {
+      0% { transform: translateX(-420px); }
+      100% { transform: translateX(1320px); }
+    }
+    .w-a { animation: waveA 9s linear infinite; }
+    .w-b { animation: waveB 13s linear infinite; }
+    .w-c { animation: waveC 17s linear infinite; }
+    .bf { animation: beamFoot 5s cubic-bezier(0.4, 0, 0.2, 1) infinite; }
   </style>
   <g clip-path="url(#footClip)">
-    <rect width="1200" height="104" fill="#09090B"/>
-    <rect x="180" y="0" width="840" height="2" fill="url(#footLine)"/>
-    <!-- Animated Dual Sine Waves -->
-    <g class="w-a" opacity="0.16">
-      <path d="M 0 74 Q 150 48 300 74 T 600 74 T 900 74 T 1200 74 T 1500 74 T 1800 74 L 1800 104 L 0 104 Z" fill="#38BDF8"/>
+    <rect width="1200" height="116" fill="#07070A"/>
+    <rect x="0" y="0" width="420" height="2.5" fill="url(#footBeam)" class="bf"/>
+    <!-- Triple-Layered Kinetic Aurora Waves -->
+    <g class="w-a" opacity="0.2">
+      <path d="M 0 80 Q 150 48 300 80 T 600 80 T 900 80 T 1200 80 T 1500 80 T 1800 80 L 1800 116 L 0 116 Z" fill="#38BDF8"/>
     </g>
-    <g class="w-b" opacity="0.12">
-      <path d="M 0 82 Q 150 58 300 82 T 600 82 T 900 82 T 1200 82 T 1500 82 T 1800 82 L 1800 104 L 0 104 Z" fill="#A78BFA"/>
+    <g class="w-b" opacity="0.16">
+      <path d="M 0 88 Q 150 56 300 88 T 600 88 T 900 88 T 1200 88 T 1500 88 T 1800 88 L 1800 116 L 0 116 Z" fill="#8B5CF6"/>
     </g>
-    <text x="36" y="48" fill="#E4E4E7" font-size="12" font-weight="600" letter-spacing="1.4" class="mono">BANOTH SIDDHARTH  //  EQUINOX SPHERE · OFC360 · THE REELS PRO</text>
+    <g class="w-c" opacity="0.14">
+      <path d="M 0 96 Q 150 68 300 96 T 600 96 T 900 96 T 1200 96 T 1500 96 T 1800 96 L 1800 116 L 0 116 Z" fill="#C084FC"/>
+    </g>
+    <text x="36" y="48" fill="#FAFAFA" font-size="12" font-weight="600" letter-spacing="1.4" class="mono">BANOTH SIDDHARTH  //  EQUINOX SPHERE · OFC HR · THE REELS PRO · SIDDU UNFILTERED</text>
     <text x="1164" y="48" text-anchor="end" fill="#A1A1AA" font-size="11.5" letter-spacing="1.4" class="mono">ENGINEERED FOR EXECUTION · HYDERABAD, IN</text>
   </g>
-  <rect x="0.5" y="0.5" width="1199" height="103" rx="12" fill="none" stroke="#27272A" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="1199" height="115" rx="14" fill="none" stroke="#27272A" stroke-width="1"/>
 </svg>
