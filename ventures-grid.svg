@@ -1,42 +1,88 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 416" width="1200" height="416" role="img" aria-label="Active Ventures — Equinox Sphere, OFC360, The Reels Pro, Sidhu Unfiltered">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 416" width="1200" height="416" role="img" aria-label="Active Ventures — Animated Bento Grid">
+  <defs>
+    <linearGradient id="barCyan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="barViolet" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#A78BFA" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#A78BFA" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#A78BFA" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="barPurple" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C084FC" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#C084FC" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#C084FC" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="barWhite" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FAFAFA" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FAFAFA" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#FAFAFA" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="c1"><rect x="0" y="0" width="588" height="198" rx="14"/></clipPath>
+    <clipPath id="c2"><rect x="0" y="0" width="588" height="198" rx="14"/></clipPath>
+    <clipPath id="c3"><rect x="0" y="0" width="588" height="198" rx="14"/></clipPath>
+    <clipPath id="c4"><rect x="0" y="0" width="588" height="198" rx="14"/></clipPath>
+  </defs>
   <style>
     .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif; }
     .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+    @keyframes glideBar {
+      0% { transform: translateX(-220px); }
+      100% { transform: translateX(620px); }
+    }
+    @keyframes dotPulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.25; }
+    }
+    .glide-1 { animation: glideBar 4.8s ease-in-out infinite; }
+    .glide-2 { animation: glideBar 4.8s ease-in-out 1.2s infinite; }
+    .glide-3 { animation: glideBar 4.8s ease-in-out 2.4s infinite; }
+    .glide-4 { animation: glideBar 4.8s ease-in-out 3.6s infinite; }
+    .dot-1 { animation: dotPulse 2s ease-in-out infinite; }
+    .dot-2 { animation: dotPulse 2s ease-in-out 0.5s infinite; }
+    .dot-3 { animation: dotPulse 2s ease-in-out 1s infinite; }
+    .dot-4 { animation: dotPulse 2s ease-in-out 1.5s infinite; }
   </style>
 
   <!-- Card 1: Equinox Sphere / Equinox OS -->
   <g transform="translate(0, 0)">
-    <rect x="0.5" y="0.5" width="587" height="197" rx="14" fill="#0D1117" stroke="#27272A" stroke-width="1"/>
-    <rect x="24" y="0.5" width="96" height="2.5" rx="1" fill="#38BDF8"/>
+    <g clip-path="url(#c1)">
+      <rect x="0" y="0" width="588" height="198" fill="#0D1117"/>
+      <rect x="0" y="0" width="220" height="2.8" fill="url(#barCyan)" class="glide-1"/>
+    </g>
+    <rect x="0.5" y="0.5" width="587" height="197" rx="14" fill="none" stroke="#27272A" stroke-width="1"/>
     <text x="26" y="34" fill="#38BDF8" font-size="11" font-weight="700" letter-spacing="1.4" class="mono">01 · FLAGSHIP VENTURE</text>
-    <rect x="444" y="18" width="118" height="22" rx="11" fill="#082F49" stroke="#0369A1" stroke-width="0.8"/>
-    <text x="503" y="33" text-anchor="middle" fill="#7DD3FC" font-size="10" font-weight="600" letter-spacing="0.8" class="mono">0 → 1 · B2C</text>
+    <rect x="434" y="18" width="128" height="22" rx="11" fill="#082F49" stroke="#0369A1" stroke-width="0.8"/>
+    <circle cx="448" cy="29" r="3" fill="#38BDF8" class="dot-1"/>
+    <text x="504" y="33" text-anchor="middle" fill="#7DD3FC" font-size="10" font-weight="600" letter-spacing="0.8" class="mono">0 → 1 · B2C</text>
 
     <text x="26" y="72" fill="#FAFAFA" font-size="22" font-weight="700" class="sans">Equinox Sphere / Equinox OS</text>
     <text x="26" y="102" fill="#A1A1AA" font-size="13.5" class="sans">AI-native Global Travel Super App built for end-to-end Travel Orchestration,</text>
     <text x="26" y="122" fill="#A1A1AA" font-size="13.5" class="sans">not basic aggregation. Locked V1 launch corridor: Hyderabad → Dubai.</text>
 
-    <!-- Tech pills -->
     <rect x="26" y="146" width="118" height="26" rx="6" fill="#18181B" stroke="#27272A"/>
     <text x="85" y="163" text-anchor="middle" fill="#D4D4D8" font-size="11" class="mono">OR-Tools Engine</text>
-
     <rect x="152" y="146" width="128" height="26" rx="6" fill="#18181B" stroke="#27272A"/>
     <text x="216" y="163" text-anchor="middle" fill="#D4D4D8" font-size="11" class="mono">PostGIS Centroid</text>
-
     <rect x="288" y="146" width="124" height="26" rx="6" fill="#18181B" stroke="#27272A"/>
     <text x="350" y="163" text-anchor="middle" fill="#D4D4D8" font-size="11" class="mono">Offline SQLite AI</text>
-
     <rect x="420" y="146" width="142" height="26" rx="6" fill="#18181B" stroke="#27272A"/>
     <text x="491" y="163" text-anchor="middle" fill="#D4D4D8" font-size="11" class="mono">Duffel · RateHawk</text>
   </g>
 
   <!-- Card 2: OFC360 / OFC HR -->
   <g transform="translate(612, 0)">
-    <rect x="0.5" y="0.5" width="587" height="197" rx="14" fill="#0D1117" stroke="#27272A" stroke-width="1"/>
-    <rect x="24" y="0.5" width="96" height="2.5" rx="1" fill="#A78BFA"/>
+    <g clip-path="url(#c2)">
+      <rect x="0" y="0" width="588" height="198" fill="#0D1117"/>
+      <rect x="0" y="0" width="220" height="2.8" fill="url(#barViolet)" class="glide-2"/>
+    </g>
+    <rect x="0.5" y="0.5" width="587" height="197" rx="14" fill="none" stroke="#27272A" stroke-width="1"/>
     <text x="26" y="34" fill="#A78BFA" font-size="11" font-weight="700" letter-spacing="1.4" class="mono">02 · ENTERPRISE AI</text>
-    <rect x="454" y="18" width="108" height="22" rx="11" fill="#2E1065" stroke="#6D28D9" stroke-width="0.8"/>
-    <text x="508" y="33" text-anchor="middle" fill="#DDD6FE" font-size="10" font-weight="600" letter-spacing="0.8" class="mono">API-FIRST</text>
+    <rect x="444" y="18" width="118" height="22" rx="11" fill="#2E1065" stroke="#6D28D9" stroke-width="0.8"/>
+    <circle cx="458" cy="29" r="3" fill="#A78BFA" class="dot-2"/>
+    <text x="509" y="33" text-anchor="middle" fill="#DDD6FE" font-size="10" font-weight="600" letter-spacing="0.8" class="mono">API-FIRST</text>
 
     <text x="26" y="72" fill="#FAFAFA" font-size="22" font-weight="700" class="sans">OFC360 / OFC HR</text>
     <text x="26" y="102" fill="#A1A1AA" font-size="13.5" class="sans">Enterprise AI HR &amp; workforce management platform driven by 6–7 autonomous</text>
@@ -44,24 +90,25 @@
 
     <rect x="26" y="146" width="132" height="26" rx="6" fill="#18181B" stroke="#27272A"/>
     <text x="92" y="163" text-anchor="middle" fill="#D4D4D8" font-size="11" class="mono">6–7 AI Agents</text>
-
     <rect x="166" y="146" width="132" height="26" rx="6" fill="#18181B" stroke="#27272A"/>
     <text x="232" y="163" text-anchor="middle" fill="#D4D4D8" font-size="11" class="mono">Autonomous ATS</text>
-
     <rect x="306" y="146" width="122" height="26" rx="6" fill="#18181B" stroke="#27272A"/>
     <text x="367" y="163" text-anchor="middle" fill="#D4D4D8" font-size="11" class="mono">Payroll &amp; Ops</text>
-
     <rect x="436" y="146" width="126" height="26" rx="6" fill="#18181B" stroke="#27272A"/>
     <text x="499" y="163" text-anchor="middle" fill="#D4D4D8" font-size="11" class="mono">Workforce API</text>
   </g>
 
   <!-- Card 3: The Reels Pro -->
   <g transform="translate(0, 218)">
-    <rect x="0.5" y="0.5" width="587" height="197" rx="14" fill="#0D1117" stroke="#27272A" stroke-width="1"/>
-    <rect x="24" y="0.5" width="96" height="2.5" rx="1" fill="#C084FC"/>
+    <g clip-path="url(#c3)">
+      <rect x="0" y="0" width="588" height="198" fill="#0D1117"/>
+      <rect x="0" y="0" width="220" height="2.8" fill="url(#barPurple)" class="glide-3"/>
+    </g>
+    <rect x="0.5" y="0.5" width="587" height="197" rx="14" fill="none" stroke="#27272A" stroke-width="1"/>
     <text x="26" y="34" fill="#C084FC" font-size="11" font-weight="700" letter-spacing="1.4" class="mono">03 · COMMERCIAL PRODUCTION</text>
-    <rect x="432" y="18" width="130" height="22" rx="11" fill="#3B0764" stroke="#9333EA" stroke-width="0.8"/>
-    <text x="497" y="33" text-anchor="middle" fill="#E9D5FF" font-size="10" font-weight="600" letter-spacing="0.8" class="mono">HYDERABAD · LIVE</text>
+    <rect x="422" y="18" width="140" height="22" rx="11" fill="#3B0764" stroke="#9333EA" stroke-width="0.8"/>
+    <circle cx="436" cy="29" r="3" fill="#10B981" class="dot-3"/>
+    <text x="498" y="33" text-anchor="middle" fill="#E9D5FF" font-size="10" font-weight="600" letter-spacing="0.8" class="mono">HYDERABAD · LIVE</text>
 
     <text x="26" y="72" fill="#FAFAFA" font-size="22" font-weight="700" class="sans">The Reels Pro</text>
     <text x="26" y="102" fill="#A1A1AA" font-size="13.5" class="sans">Full-service commercial reel &amp; video production company partnering with</text>
@@ -69,39 +116,37 @@
 
     <rect x="26" y="146" width="126" height="26" rx="6" fill="#18181B" stroke="#27272A"/>
     <text x="89" y="163" text-anchor="middle" fill="#D4D4D8" font-size="11" class="mono">thereelspro.com</text>
-
     <rect x="160" y="146" width="134" height="26" rx="6" fill="#18181B" stroke="#27272A"/>
     <text x="227" y="163" text-anchor="middle" fill="#D4D4D8" font-size="11" class="mono">Automotive Ops</text>
-
     <rect x="302" y="146" width="126" height="26" rx="6" fill="#18181B" stroke="#27272A"/>
     <text x="365" y="163" text-anchor="middle" fill="#D4D4D8" font-size="11" class="mono">Shoot-to-Edit</text>
-
     <rect x="436" y="146" width="126" height="26" rx="6" fill="#18181B" stroke="#27272A"/>
     <text x="499" y="163" text-anchor="middle" fill="#D4D4D8" font-size="11" class="mono">@the.reelspro</text>
   </g>
 
   <!-- Card 4: Sidhu Unfiltered -->
   <g transform="translate(612, 218)">
-    <rect x="0.5" y="0.5" width="587" height="197" rx="14" fill="#0D1117" stroke="#27272A" stroke-width="1"/>
-    <rect x="24" y="0.5" width="96" height="2.5" rx="1" fill="#FAFAFA"/>
+    <g clip-path="url(#c4)">
+      <rect x="0" y="0" width="588" height="198" fill="#0D1117"/>
+      <rect x="0" y="0" width="220" height="2.8" fill="url(#barWhite)" class="glide-4"/>
+    </g>
+    <rect x="0.5" y="0.5" width="587" height="197" rx="14" fill="none" stroke="#27272A" stroke-width="1"/>
     <text x="26" y="34" fill="#E4E4E7" font-size="11" font-weight="700" letter-spacing="1.4" class="mono">04 · OWNED DISTRIBUTION</text>
-    <rect x="424" y="18" width="138" height="22" rx="11" fill="#18181B" stroke="#52525B" stroke-width="0.8"/>
-    <text x="493" y="33" text-anchor="middle" fill="#FAFAFA" font-size="10" font-weight="600" letter-spacing="0.8" class="mono">BUILD IN PUBLIC</text>
+    <rect x="414" y="18" width="148" height="22" rx="11" fill="#18181B" stroke="#52525B" stroke-width="0.8"/>
+    <circle cx="428" cy="29" r="3" fill="#FAFAFA" class="dot-4"/>
+    <text x="494" y="33" text-anchor="middle" fill="#FAFAFA" font-size="10" font-weight="600" letter-spacing="0.8" class="mono">BUILD IN PUBLIC</text>
 
     <text x="26" y="72" fill="#FAFAFA" font-size="22" font-weight="700" class="sans">Sidhu Unfiltered</text>
-    <text x="26" y="102" fill="#A1A1AA" font-size="13.5" class="sans">Founder media channel across Instagram, LinkedIn &amp; X (English &amp; Telugu).</text>
+    <text x="26" y="102" fill="#A1A1AA" font-size="13.5" class="sans">Founder media channel across Instagram &amp; LinkedIn (English &amp; Telugu).</text>
     <text x="26" y="122" fill="#A1A1AA" font-size="13.5" class="sans">Documenting raw 0-to-1 product builds, commercial shoots &amp; distribution.</text>
 
     <rect x="26" y="146" width="136" height="26" rx="6" fill="#18181B" stroke="#27272A"/>
     <text x="94" y="163" text-anchor="middle" fill="#D4D4D8" font-size="11" class="mono">Owned Audience</text>
-
     <rect x="170" y="146" width="136" height="26" rx="6" fill="#18181B" stroke="#27272A"/>
     <text x="238" y="163" text-anchor="middle" fill="#D4D4D8" font-size="11" class="mono">English &amp; Telugu</text>
-
     <rect x="314" y="146" width="124" height="26" rx="6" fill="#18181B" stroke="#27272A"/>
     <text x="376" y="163" text-anchor="middle" fill="#D4D4D8" font-size="11" class="mono">Founder Media</text>
-
     <rect x="446" y="146" width="116" height="26" rx="6" fill="#18181B" stroke="#27272A"/>
-    <text x="504" y="163" text-anchor="middle" fill="#D4D4D8" font-size="11" class="mono">IG · LI · X</text>
+    <text x="504" y="163" text-anchor="middle" fill="#D4D4D8" font-size="11" class="mono">@__b.siddu</text>
   </g>
 </svg>

@@ -1,16 +1,39 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 88" width="1200" height="88" role="img" aria-label="Banoth Siddharth Footer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 104" width="1200" height="104" role="img" aria-label="Animated Footer Banner">
   <defs>
     <linearGradient id="footLine" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#27272A" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.75"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.85"/>
       <stop offset="100%" stop-color="#27272A" stop-opacity="0"/>
     </linearGradient>
+    <clipPath id="footClip">
+      <rect x="0" y="0" width="1200" height="104" rx="12"/>
+    </clipPath>
   </defs>
   <style>
     .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+    @keyframes waveA {
+      0% { transform: translateX(0px); }
+      100% { transform: translateX(-600px); }
+    }
+    @keyframes waveB {
+      0% { transform: translateX(-600px); }
+      100% { transform: translateX(0px); }
+    }
+    .w-a { animation: waveA 12s linear infinite; }
+    .w-b { animation: waveB 16s linear infinite; }
   </style>
-  <rect x="0.5" y="0.5" width="1199" height="87" rx="12" fill="#09090B" stroke="#27272A" stroke-width="1"/>
-  <rect x="180" y="0.5" width="840" height="2" fill="url(#footLine)"/>
-  <text x="36" y="49" fill="#E4E4E7" font-size="12" font-weight="600" letter-spacing="1.4" class="mono">BANOTH SIDDHARTH  //  EQUINOX SPHERE · OFC360 · THE REELS PRO</text>
-  <text x="1164" y="49" text-anchor="end" fill="#71717A" font-size="11.5" letter-spacing="1.4" class="mono">ENGINEERED FOR EXECUTION · HYDERABAD, IN</text>
+  <g clip-path="url(#footClip)">
+    <rect width="1200" height="104" fill="#09090B"/>
+    <rect x="180" y="0" width="840" height="2" fill="url(#footLine)"/>
+    <!-- Animated Dual Sine Waves -->
+    <g class="w-a" opacity="0.16">
+      <path d="M 0 74 Q 150 48 300 74 T 600 74 T 900 74 T 1200 74 T 1500 74 T 1800 74 L 1800 104 L 0 104 Z" fill="#38BDF8"/>
+    </g>
+    <g class="w-b" opacity="0.12">
+      <path d="M 0 82 Q 150 58 300 82 T 600 82 T 900 82 T 1200 82 T 1500 82 T 1800 82 L 1800 104 L 0 104 Z" fill="#A78BFA"/>
+    </g>
+    <text x="36" y="48" fill="#E4E4E7" font-size="12" font-weight="600" letter-spacing="1.4" class="mono">BANOTH SIDDHARTH  //  EQUINOX SPHERE · OFC360 · THE REELS PRO</text>
+    <text x="1164" y="48" text-anchor="end" fill="#A1A1AA" font-size="11.5" letter-spacing="1.4" class="mono">ENGINEERED FOR EXECUTION · HYDERABAD, IN</text>
+  </g>
+  <rect x="0.5" y="0.5" width="1199" height="103" rx="12" fill="none" stroke="#27272A" stroke-width="1"/>
 </svg>

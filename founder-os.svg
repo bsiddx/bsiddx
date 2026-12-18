@@ -1,12 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 186" width="1200" height="186" role="img" aria-label="Founder Operating System">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 190" width="1200" height="190" role="img" aria-label="Animated Founder Operating System">
   <style>
     .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif; }
     .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+    @keyframes flowSignal {
+      from { stroke-dashoffset: 32; }
+      to { stroke-dashoffset: 0; }
+    }
+    .signal { stroke-dasharray: 6 10; animation: flowSignal 1.4s linear infinite; }
   </style>
 
+  <!-- Animated Signal Connectors Between Pillars -->
+  <line x1="382" y1="95" x2="414" y2="95" stroke="#27272A" stroke-width="2"/>
+  <line x1="382" y1="95" x2="414" y2="95" stroke="#38BDF8" stroke-width="2" class="signal"/>
+
+  <line x1="786" y1="95" x2="818" y2="95" stroke="#27272A" stroke-width="2"/>
+  <line x1="786" y1="95" x2="818" y2="95" stroke="#A78BFA" stroke-width="2" class="signal"/>
+
   <!-- Pillar 1 -->
-  <g transform="translate(0, 0)">
-    <rect x="0.5" y="0.5" width="386" height="185" rx="14" fill="#0D1117" stroke="#27272A" stroke-width="1"/>
+  <g transform="translate(0, 2)">
+    <rect x="0.5" y="0.5" width="381" height="185" rx="14" fill="#0D1117" stroke="#27272A" stroke-width="1"/>
     <text x="24" y="34" fill="#38BDF8" font-size="11" font-weight="700" letter-spacing="1.4" class="mono">PRINCIPLE 01</text>
     <text x="24" y="66" fill="#FAFAFA" font-size="18" font-weight="700" class="sans">Orchestration &gt; Aggregation</text>
     <text x="24" y="96" fill="#A1A1AA" font-size="13" class="sans">Nobody needs 40 browser tabs or thin</text>
@@ -16,8 +28,8 @@
   </g>
 
   <!-- Pillar 2 -->
-  <g transform="translate(407, 0)">
-    <rect x="0.5" y="0.5" width="386" height="185" rx="14" fill="#0D1117" stroke="#27272A" stroke-width="1"/>
+  <g transform="translate(409, 2)">
+    <rect x="0.5" y="0.5" width="381" height="185" rx="14" fill="#0D1117" stroke="#27272A" stroke-width="1"/>
     <text x="24" y="34" fill="#A78BFA" font-size="11" font-weight="700" letter-spacing="1.4" class="mono">PRINCIPLE 02</text>
     <text x="24" y="66" fill="#FAFAFA" font-size="18" font-weight="700" class="sans">High-Agency 0-to-1 Teams</text>
     <text x="24" y="96" fill="#A1A1AA" font-size="13" class="sans">Bootstrapped, lean, and builder-first.</text>
@@ -27,8 +39,8 @@
   </g>
 
   <!-- Pillar 3 -->
-  <g transform="translate(814, 0)">
-    <rect x="0.5" y="0.5" width="386" height="185" rx="14" fill="#0D1117" stroke="#27272A" stroke-width="1"/>
+  <g transform="translate(818, 2)">
+    <rect x="0.5" y="0.5" width="381" height="185" rx="14" fill="#0D1117" stroke="#27272A" stroke-width="1"/>
     <text x="24" y="34" fill="#E4E4E7" font-size="11" font-weight="700" letter-spacing="1.4" class="mono">PRINCIPLE 03</text>
     <text x="24" y="66" fill="#FAFAFA" font-size="18" font-weight="700" class="sans">Product × Owned Distribution</text>
     <text x="24" y="96" fill="#A1A1AA" font-size="13" class="sans">Shipping great code is only half the</text>
