@@ -106,7 +106,7 @@
 
     <!-- Center Hero Name & Tagline -->
     <text x="600" y="148" text-anchor="middle" fill="#FAFAFA" font-size="58" font-weight="900" letter-spacing="2" class="sans">BANOTH SIDDHARTH</text>
-    <text x="600" y="186" text-anchor="middle" fill="#D4D4D8" font-size="17" font-weight="500" letter-spacing="0.6" class="sans">Architecting an AI Travel Super App  ·  Autonomous HR Agents  ·  Commercial Media Empire</text>
+    <text x="600" y="186" text-anchor="middle" fill="#D4D4D8" font-size="17" font-weight="500" letter-spacing="0.6" class="sans">Architecting an AI Travel Super App  ·  Autonomous HR Agents  ·  Commercial Media </text>
 
     <!-- Gold Divider Line -->
     <line x1="80" y1="218" x2="1120" y2="218" stroke="#272420" stroke-width="1"/>
