@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 330" width="1200" height="330" role="img" aria-label="The Reels Pro and Siddu Unfiltered — Animated Commercial Production and Upload Studio">
+  <defs>
+    <linearGradient id="rpBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090508"/>
+      <stop offset="100%" stop-color="#140812"/>
+    </linearGradient>
+    <radialGradient id="crimsonAura" cx="22%" cy="50%" r="44%">
+      <stop offset="0%" stop-color="#FF2E63" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#99499C" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#090508" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="progGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF2E63"/>
+      <stop offset="50%" stop-color="#99499C"/>
+      <stop offset="100%" stop-color="#FBBF24"/>
+    </linearGradient>
+    <clipPath id="rpClip">
+      <rect x="0" y="0" width="1200" height="330" rx="16"/>
+    </clipPath>
+  </defs>
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+
+    @keyframes recDot { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0.15; } }
+    @keyframes scrubMove {
+      0% { transform: translateX(0px); }
+      100% { transform: translateX(352px); }
+    }
+    @keyframes uploadRise {
+      0% { transform: translateY(16px); opacity: 0; }
+      35% { opacity: 1; }
+      75% { opacity: 0.9; }
+      100% { transform: translateY(-24px); opacity: 0; }
+    }
+    @keyframes eqA { 0%,100% { height: 10px; y: 158px; } 50% { height: 34px; y: 134px; } }
+    @keyframes eqB { 0%,100% { height: 28px; y: 140px; } 50% { height: 12px; y: 156px; } }
+    @keyframes eqC { 0%,100% { height: 16px; y: 152px; } 50% { height: 42px; y: 126px; } }
+    @keyframes eqD { 0%,100% { height: 36px; y: 132px; } 50% { height: 14px; y: 154px; } }
+    @keyframes focusBox {
+      0%, 100% { transform: translate(0px, 0px); }
+      50% { transform: translate(6px, -4px); }
+    }
+
+    .rdot { animation: recDot 1s steps(1, end) infinite; }
+    .scrub { animation: scrubMove 3.6s linear infinite; }
+    .up1 { animation: uploadRise 2s ease-out infinite; }
+    .up2 { animation: uploadRise 2s ease-out 0.65s infinite; }
+    .up3 { animation: uploadRise 2s ease-out 1.3s infinite; }
+    .ea { animation: eqA 0.8s ease-in-out infinite; }
+    .eb { animation: eqB 0.7s ease-in-out infinite; }
+    .ec { animation: eqC 0.95s ease-in-out infinite; }
+    .ed { animation: eqD 0.85s ease-in-out infinite; }
+    .fbox { animation: focusBox 3.2s ease-in-out infinite; }
+  </style>
+
+  <g clip-path="url(#rpClip)">
+    <rect width="1200" height="330" fill="url(#rpBg)"/>
+    <rect width="1200" height="330" fill="url(#crimsonAura)"/>
+
+    <!-- Left: Animated 9:16 Commercial Reel Camera Frame -->
+    <g transform="translate(42, 26)">
+      <rect x="0" y="0" width="166" height="278" rx="22" fill="#0D0A0E" stroke="#3B1D33" stroke-width="2"/>
+      <!-- Camera Screen Inner -->
+      <rect x="10" y="12" width="146" height="254" rx="14" fill="#150C14" stroke="#2A1726" stroke-width="1"/>
+      <!-- Top REC Status -->
+      <circle cx="28" cy="30" r="4" fill="#FF2E63" class="rdot"/>
+      <text x="38" y="34" fill="#FAFAFA" font-size="9.5" font-weight="700" class="mono">REC  4K · 60FPS</text>
+
+      <!-- Animated Camera Focus Reticle -->
+      <g class="fbox">
+        <path d="M 46 84 L 46 72 L 58 72 M 108 72 L 120 72 L 120 84 M 46 112 L 46 124 L 58 124 M 108 124 L 120 124 L 120 112" fill="none" stroke="#FBBF24" stroke-width="1.6"/>
+        <circle cx="83" cy="98" r="3" fill="#FF2E63"/>
+      </g>
+
+      <!-- Live Bouncing Beat-Synced Audio Equalizer -->
+      <rect x="34" y="150" width="6" height="18" rx="3" fill="#FF2E63" class="ea"/>
+      <rect x="46" y="140" width="6" height="28" rx="3" fill="#99499C" class="eb"/>
+      <rect x="58" y="146" width="6" height="22" rx="3" fill="#FBBF24" class="ec"/>
+      <rect x="70" y="136" width="6" height="32" rx="3" fill="#FF2E63" class="ed"/>
+      <rect x="82" y="148" width="6" height="20" rx="3" fill="#99499C" class="ea"/>
+      <rect x="94" y="138" width="6" height="30" rx="3" fill="#FBBF24" class="eb"/>
+      <rect x="106" y="144" width="6" height="24" rx="3" fill="#FF2E63" class="ec"/>
+      <rect x="118" y="140" width="6" height="28" rx="3" fill="#99499C" class="ed"/>
+
+      <!-- Bottom Reel Label -->
+      <rect x="24" y="218" width="118" height="24" rx="12" fill="#231020" stroke="#99499C" stroke-opacity="0.7"/>
+      <text x="83" y="234" text-anchor="middle" fill="#FAFAFA" font-size="9.5" font-weight="700" class="mono">9:16 REEL LIVE</text>
+    </g>
+
+    <!-- Center: Production Story + Animated Video Edit Timeline & Upload Launcher -->
+    <g transform="translate(242, 34)">
+      <text x="0" y="14" fill="#FF2E63" font-size="11" font-weight="700" letter-spacing="1.8" class="mono">SCENE 03 // THE REELS PRO  ·  SIDDU UNFILTERED</text>
+      <text x="0" y="48" fill="#FAFAFA" font-size="24" font-weight="800" class="sans">Shoot → Edit → Viral Distribution</text>
+      <text x="0" y="76" fill="#A1A1AA" font-size="13" class="sans">Full-service commercial reels for Mercedes-Benz Silver Star,</text>
+      <text x="0" y="96" fill="#A1A1AA" font-size="13" class="sans">RAAM Honda &amp; RAAM MG — plus Siddu Unfiltered founder media.</text>
+
+      <!-- Animated Video Edit Timeline -->
+      <rect x="0" y="120" width="430" height="86" rx="12" fill="#110A11" stroke="#311A2D" stroke-width="1"/>
+      <text x="16" y="140" fill="#D4D4D8" font-size="10" font-weight="700" letter-spacing="1.2" class="mono">TIMELINE  //  SHOOT → BEAT-SYNC EDIT → EXPORT → UPLOAD</text>
+      <!-- Colored Edit Clips -->
+      <rect x="16" y="152" width="112" height="16" rx="4" fill="#FF2E63" fill-opacity="0.75"/>
+      <rect x="134" y="152" width="146" height="16" rx="4" fill="#99499C" fill-opacity="0.85"/>
+      <rect x="286" y="152" width="128" height="16" rx="4" fill="#F59E0B" fill-opacity="0.8"/>
+      <!-- Audio Track -->
+      <rect x="16" y="174" width="398" height="14" rx="4" fill="#1F1220" stroke="#3F213B"/>
+      <rect x="16" y="174" width="398" height="14" rx="4" fill="url(#progGrad)" fill-opacity="0.25"/>
+      <!-- Animated Moving Playhead Scrubber! -->
+      <g class="scrub">
+        <line x1="22" y1="146" x2="22" y2="196" stroke="#FAFAFA" stroke-width="2"/>
+        <polygon points="17,144 27,144 22,151" fill="#FBBF24"/>
+      </g>
+
+      <!-- Bottom Handles Strip -->
+      <rect x="0" y="222" width="144" height="30" rx="8" fill="#1B0F1A" stroke="#99499C" stroke-opacity="0.6"/>
+      <text x="72" y="241" text-anchor="middle" fill="#E9D5FF" font-size="11" font-weight="700" class="mono">@the.reelspro</text>
+
+      <rect x="154" y="222" width="132" height="30" rx="8" fill="#1B0F1A" stroke="#FF2E63" stroke-opacity="0.6"/>
+      <text x="220" y="241" text-anchor="middle" fill="#FDA4AF" font-size="11" font-weight="700" class="mono">@__b.siddu</text>
+
+      <rect x="296" y="222" width="134" height="30" rx="8" fill="#1B0F1A" stroke="#F59E0B" stroke-opacity="0.5"/>
+      <text x="363" y="241" text-anchor="middle" fill="#FDE68A" font-size="11" font-weight="700" class="mono">thereelspro.com</text>
+    </g>
+
+    <!-- Right: Animated Upload & Distribution Rocket Telemetry -->
+    <g transform="translate(744, 34)">
+      <rect x="0" y="0" width="420" height="262" rx="14" fill="#110910" stroke="#381A30" stroke-width="1"/>
+      <text x="20" y="28" fill="#FF2E63" font-size="10.5" font-weight="700" letter-spacing="1.5" class="mono">LIVE UPLOAD &amp; DISTRIBUTION ENGINE</text>
+      <line x1="20" y1="40" x2="400" y2="40" stroke="#2D1528" stroke-width="1"/>
+
+      <!-- Animated Rising Upload Chevrons -->
+      <g transform="translate(348, 128)">
+        <circle cx="0" cy="0" r="36" fill="#1D0D1A" stroke="#FF2E63" stroke-opacity="0.45"/>
+        <path d="M -12 8 L 0 -4 L 12 8" fill="none" stroke="#FF2E63" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="up1"/>
+        <path d="M -12 8 L 0 -4 L 12 8" fill="none" stroke="#FBBF24" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="up2"/>
+        <path d="M -12 8 L 0 -4 L 12 8" fill="none" stroke="#FAFAFA" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="up3"/>
+      </g>
+
+      <text x="22" y="76" fill="#FAFAFA" font-size="15" font-weight="700" class="sans">The Reels Pro Studio</text>
+      <text x="22" y="96" fill="#A1A1AA" font-size="12" class="sans">Mercedes-Benz Silver Star · RAAM Honda · RAAM MG</text>
+      <text x="22" y="114" fill="#C084FC" font-size="11" class="mono">Google Flow (Veo) · CapCut Pro · 9:16 Vertical</text>
+
+      <line x1="22" y1="138" x2="292" y2="138" stroke="#2D1528" stroke-width="1"/>
+
+      <text x="22" y="168" fill="#FAFAFA" font-size="15" font-weight="700" class="sans">Siddu Unfiltered</text>
+      <text x="22" y="188" fill="#A1A1AA" font-size="12" class="sans">Documenting raw 0-to-1 builds &amp; shoots</text>
+      <text x="22" y="206" fill="#FBBF24" font-size="11" class="mono">English &amp; Telugu · Owned Founder Distribution</text>
+
+      <rect x="22" y="224" width="376" height="22" rx="6" fill="#1E0E1B" stroke="#99499C" stroke-opacity="0.4"/>
+      <text x="210" y="239" text-anchor="middle" fill="#FAFAFA" font-size="10.5" font-weight="600" letter-spacing="1" class="mono">UPLOADING NEXT CAMPAIGN · HYDERABAD</text>
+    </g>
+  </g>
+  <rect x="0.5" y="0.5" width="1199" height="329" rx="16" fill="none" stroke="#361B2F" stroke-width="1"/>
+</svg>

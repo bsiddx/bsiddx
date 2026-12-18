@@ -1,90 +1,79 @@
 <div align="center">
-  <img src="./hero-banner.svg" alt="Banoth Siddharth — Founder & Product Architect" width="100%" />
+  <img src="./hero-banner.svg" alt="Banoth Siddharth — Cinematic Founder Command Center" width="100%" />
 </div>
 
 <div align="center">
   <a href="https://github.com/bsiddx">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=920&height=42&lines=Founder+%26+Product+Architect+%C2%B7+Building+Equinox+OS+(India+%E2%86%92+Dubai);Architecting+Multi-Agent+Enterprise+HR+Systems+(OFC+HR);Running+Commercial+Video+Production+%40+The+Reels+Pro;Documenting+the+0-to-1+Build+in+Public+%C2%B7+Siddu+Unfiltered" alt="Typing Animation" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=17&duration=2800&pause=900&color=FBBF24&center=true&vCenter=true&width=920&height=42&lines=%E2%9C%88%EF%B8%8F+Building+Equinox+OS+%E2%80%94+Global+Travel+Super+App+(India+%E2%86%92+Dubai);%F0%9F%A4%96+Building+OFC+HR+%E2%80%94+6%E2%80%937+Autonomous+AI+Agents+Replacing+Legacy+HR;%F0%9F%8E%AC+Running+The+Reels+Pro+%E2%80%94+Commercial+Reels+%26+Automotive+Production;%F0%9F%93%A1+Building+in+Public+%C2%B7+Siddu+Unfiltered+(%40__b.siddu)" alt="Typing Animation" />
   </a>
 </div>
 
 <div align="center">
   <a href="https://thereelspro.com">
-    <img src="https://img.shields.io/badge/THE_REELS_PRO-thereelspro.com-09090B?style=for-the-badge&logo=vercel&logoColor=white&labelColor=18181B" alt="The Reels Pro" />
+    <img src="https://img.shields.io/badge/THE_REELS_PRO-thereelspro.com-09090B?style=for-the-badge&logo=vercel&logoColor=FBBF24&labelColor=181512" alt="The Reels Pro" />
   </a>
   <a href="https://instagram.com/the.reelspro">
-    <img src="https://img.shields.io/badge/@the.reelspro-09090B?style=for-the-badge&logo=instagram&logoColor=99499C&labelColor=18181B" alt="The Reels Pro Instagram" />
+    <img src="https://img.shields.io/badge/REELS_PRO_IG-@the.reelspro-09090B?style=for-the-badge&logo=instagram&logoColor=FF2E63&labelColor=181512" alt="The Reels Pro Instagram" />
   </a>
   <a href="https://www.linkedin.com/in/banoth-siddharth-b94aa1237/">
-    <img src="https://img.shields.io/badge/LINKEDIN-Banoth_Siddharth-09090B?style=for-the-badge&logo=linkedin&logoColor=38BDF8&labelColor=18181B" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LINKEDIN-Banoth_Siddharth-09090B?style=for-the-badge&logo=linkedin&logoColor=FBBF24&labelColor=181512" alt="LinkedIn" />
   </a>
   <a href="https://instagram.com/__b.siddu">
-    <img src="https://img.shields.io/badge/SIDDU_UNFILTERED-@__b.siddu-09090B?style=for-the-badge&logo=instagram&logoColor=C084FC&labelColor=18181B" alt="Siddu Unfiltered Instagram" />
+    <img src="https://img.shields.io/badge/SIDDU_UNFILTERED-@__b.siddu-09090B?style=for-the-badge&logo=instagram&logoColor=F97316&labelColor=181512" alt="Siddu Unfiltered Instagram" />
   </a>
   <a href="mailto:bsiddharth1607@gmail.com">
-    <img src="https://img.shields.io/badge/EMAIL-bsiddharth1607@gmail.com-09090B?style=for-the-badge&logo=gmail&logoColor=FAFAFA&labelColor=18181B" alt="Email" />
+    <img src="https://img.shields.io/badge/EMAIL-bsiddharth1607@gmail.com-09090B?style=for-the-badge&logo=gmail&logoColor=10B981&labelColor=181512" alt="Email" />
   </a>
 </div>
 
 <br/>
 
+### `01 // EQUINOX OS — TRAVEL SUPER APP (INDIA → DUBAI)`
+
 <div align="center">
-  <img src="./tech-ticker.svg" alt="Dual-Row Animated Build Stack & Ventures Ticker" width="100%" />
+  <img src="./equinox-flight-scene.svg" alt="Equinox OS — Animated India to Dubai Flight and Travel Super App" width="100%" />
 </div>
 
 <br/>
 
-### `01 THE THESIS`
-
-I build **AI-native products, multi-agent systems, and commercial media engines** out of Hyderabad, India.
-
-Most software stops at search or chatbots. My work focuses on **orchestration**—turning fragmented, high-friction workflows in global travel and enterprise HR into deterministic, API-first systems that execute end to end. Alongside software, I run a commercial video production studio and build in public so every product launches with owned distribution from day one.
-
-- **Currently Architecting:** **Equinox OS** (under **Equinox Sphere**) — a B2C-first Global Travel Super App launching on the **India to Dubai** corridor.
-- **Enterprise AI Track:** **OFC HR** — an API-first HR and workforce platform powered by **6–7 autonomous AI agents**.
-- **Commercial Operations:** **The Reels Pro** — full-service commercial reel and video production for automotive leaders and growth brands.
-- **Always Open To:** Meeting high-agency AI engineers, systems architects, and founding builders who want to co-own 0-to-1 products.
-
-<br/>
-
-### `02 ACTIVE VENTURES`
+### `02 // OFC HR — AUTONOMOUS AI AGENTS REPLACING LEGACY HR`
 
 <div align="center">
-  <img src="./ventures-grid.svg" alt="Active Ventures — Equinox Sphere, OFC HR, The Reels Pro, Siddu Unfiltered" width="100%" />
+  <img src="./ofchr-agents-scene.svg" alt="OFC HR — Animated Multi-Agent AI Workforce Engine" width="100%" />
 </div>
 
 <br/>
 
-### `03 FOUNDER OPERATING SYSTEM`
+### `03 // THE REELS PRO & SIDDU UNFILTERED — PRODUCTION × DISTRIBUTION`
 
 <div align="center">
-  <img src="./founder-os.svg" alt="Founder Operating System" width="100%" />
+  <img src="./reelspro-studio-scene.svg" alt="The Reels Pro and Siddu Unfiltered — Animated Cinema Shoot and Viral Upload Studio" width="100%" />
 </div>
 
 <br/>
 
-### `04 ARCHITECTURE & BUILD STACK`
+### `04 // ARCHITECTURE & BUILD STACK`
 
 | Layer | Technologies & Supply Infrastructure |
 | :--- | :--- |
 | **Product & Web Prototyping** | `Next.js` · `TypeScript` · `Tailwind CSS` · `HTML5 / CSS3` · `PHP` · `Vercel` |
 | **Data & Offline-First Storage** | `PostgreSQL` · `Supabase` · `PostGIS` · `SQLite` |
-| **AI & Optimization Architecture** | `Multi-Agent Workflows` · `OR-Tools Auto-Scheduling` · `Zero-Hallucination Grounded AI` |
+| **AI & Optimization Architecture** | `6–7 Autonomous HR Agents` · `OR-Tools Auto-Scheduling` · `Zero-Hallucination Grounded AI` |
 | **Travel & Enterprise APIs** | `Duffel` · `RateHawk` · `Airalo` · `Welcome Pickups` · `Klook` |
-| **Workflow & Media Production** | `Git & GitHub` · `VS Code` · `Google Flow (Veo)` · `CapCut Pro` . `After Effects`|
+| **Cinema & Commercial Production** | `Google Flow (Veo)` · `CapCut Pro` · `9:16 Vertical Production` · `Git & GitHub` |
 
 <br/>
 
-### `05 GITHUB TELEMETRY`
+### `05 // GITHUB TELEMETRY`
 
 <div align="center">
-  <img height="168" src="https://github-readme-stats.vercel.app/api?username=bsiddx&show_icons=true&hide_border=true&bg_color=0B0F17&title_color=FAFAFA&icon_color=38BDF8&text_color=A1A1AA&border_radius=12" alt="GitHub Stats" />
-  <img height="168" src="https://streak-stats.demolab.com?user=bsiddx&hide_border=true&background=0B0F17&ring=38BDF8&fire=C084FC&currStreakLabel=FAFAFA&sideLabels=A1A1AA&currStreakNum=FAFAFA&sideNums=FAFAFA&dates=71717A&border_radius=12" alt="GitHub Streak" />
+  <img height="168" src="https://github-readme-stats.vercel.app/api?username=bsiddx&show_icons=true&hide_border=true&bg_color=0A090B&title_color=FBBF24&icon_color=F59E0B&text_color=D4D4D8&border_radius=12" alt="GitHub Stats" />
+  <img height="168" src="https://streak-stats.demolab.com?user=bsiddx&hide_border=true&background=0A090B&ring=F59E0B&fire=FF2E63&currStreakLabel=FBBF24&sideLabels=A1A1AA&currStreakNum=FAFAFA&sideNums=FAFAFA&dates=71717A&border_radius=12" alt="GitHub Streak" />
 </div>
 
 <br/>
 
-### `06 COLLABORATE`
+### `06 // COLLABORATE`
 
 Building something ambitious in **AI agents, travel tech, or high-velocity consumer products**—or looking to collaborate on commercial production? Reach out directly:
 
@@ -95,5 +84,5 @@ Building something ambitious in **AI agents, travel tech, or high-velocity consu
 <br/>
 
 <div align="center">
-  <img src="./footer.svg" alt="Banoth Siddharth — Engineered for Execution" width="100%" />
+  <img src="./footer.svg" alt="Banoth Siddharth — Cinematic Footer" width="100%" />
 </div>

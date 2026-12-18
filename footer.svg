@@ -1,53 +1,43 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 116" width="1200" height="116" role="img" aria-label="Animated Kinetic Aurora Footer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" width="1200" height="120" role="img" aria-label="Cinematic Filmstrip and Gold Wave Footer">
   <defs>
-    <linearGradient id="footBeam" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#38BDF8" stop-opacity="1"/>
-      <stop offset="75%" stop-color="#C084FC" stop-opacity="0.9"/>
-      <stop offset="100%" stop-color="#C084FC" stop-opacity="0"/>
+    <linearGradient id="fGold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FBBF24" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#FF2E63" stop-opacity="0"/>
     </linearGradient>
     <clipPath id="footClip">
-      <rect x="0" y="0" width="1200" height="116" rx="14"/>
+      <rect x="0" y="0" width="1200" height="120" rx="14"/>
     </clipPath>
   </defs>
   <style>
     .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
-    @keyframes waveA {
-      0% { transform: translateX(0px); }
-      100% { transform: translateX(-600px); }
+    @keyframes filmRoll {
+      from { transform: translateX(0px); }
+      to { transform: translateX(-320px); }
     }
-    @keyframes waveB {
-      0% { transform: translateX(-600px); }
-      100% { transform: translateX(0px); }
+    @keyframes waveGold {
+      from { transform: translateX(0px); }
+      to { transform: translateX(-600px); }
     }
-    @keyframes waveC {
-      0% { transform: translateX(0px); }
-      100% { transform: translateX(-600px); }
-    }
-    @keyframes beamFoot {
+    @keyframes beamF {
       0% { transform: translateX(-420px); }
       100% { transform: translateX(1320px); }
     }
-    .w-a { animation: waveA 9s linear infinite; }
-    .w-b { animation: waveB 13s linear infinite; }
-    .w-c { animation: waveC 17s linear infinite; }
-    .bf { animation: beamFoot 5s cubic-bezier(0.4, 0, 0.2, 1) infinite; }
+    .film { animation: filmRoll 4.5s linear infinite; }
+    .wg { animation: waveGold 10s linear infinite; }
+    .bf { animation: beamF 4.8s ease-in-out infinite; }
   </style>
   <g clip-path="url(#footClip)">
-    <rect width="1200" height="116" fill="#07070A"/>
-    <rect x="0" y="0" width="420" height="2.5" fill="url(#footBeam)" class="bf"/>
-    <!-- Triple-Layered Kinetic Aurora Waves -->
-    <g class="w-a" opacity="0.2">
-      <path d="M 0 80 Q 150 48 300 80 T 600 80 T 900 80 T 1200 80 T 1500 80 T 1800 80 L 1800 116 L 0 116 Z" fill="#38BDF8"/>
+    <rect width="1200" height="120" fill="#060608"/>
+    <rect x="0" y="0" width="420" height="2.5" fill="url(#fGold)" class="bf"/>
+    <!-- Animated Scrolling Cinema Filmstrip Sprockets -->
+    <g class="film"><rect x="12" y="8" width="16" height="8" rx="2" fill="#272420"/><rect x="44" y="8" width="16" height="8" rx="2" fill="#272420"/><rect x="76" y="8" width="16" height="8" rx="2" fill="#272420"/><rect x="108" y="8" width="16" height="8" rx="2" fill="#272420"/><rect x="140" y="8" width="16" height="8" rx="2" fill="#272420"/><rect x="172" y="8" width="16" height="8" rx="2" fill="#272420"/><rect x="204" y="8" width="16" height="8" rx="2" fill="#272420"/><rect x="236" y="8" width="16" height="8" rx="2" fill="#272420"/><rect x="268" y="8" width="16" height="8" rx="2" fill="#272420"/><rect x="300" y="8" width="16" height="8" rx="2" fill="#272420"/><rect x="332" y="8" width="16" height="8" rx="2" fill="#272420"/><rect x="364" y="8" width="16" height="8" rx="2" fill="#272420"/><rect x="396" y="8" width="16" height="8" rx="2" fill="#272420"/><rect x="428" y="8" width="16" height="8" rx="2" fill="#272420"/><rect x="460" y="8" width="16" height="8" rx="2" fill="#272420"/><rect x="492" y="8" width="16" height="8" rx="2" fill="#272420"/><rect x="524" y="8" width="16" height="8" rx="2" fill="#272420"/><rect x="556" y="8" width="16" height="8" rx="2" fill="#272420"/><rect x="588" y="8" width="16" height="8" rx="2" fill="#272420"/><rect x="620" y="8" width="16" height="8" rx="2" fill="#272420"/><rect x="652" y="8" width="16" height="8" rx="2" fill="#272420"/><rect x="684" y="8" width="16" height="8" rx="2" fill="#272420"/><rect x="716" y="8" width="16" height="8" rx="2" fill="#272420"/><rect x="748" y="8" width="16" height="8" rx="2" fill="#272420"/><rect x="780" y="8" width="16" height="8" rx="2" fill="#272420"/><rect x="812" y="8" width="16" height="8" rx="2" fill="#272420"/><rect x="844" y="8" width="16" height="8" rx="2" fill="#272420"/><rect x="876" y="8" width="16" height="8" rx="2" fill="#272420"/><rect x="908" y="8" width="16" height="8" rx="2" fill="#272420"/><rect x="940" y="8" width="16" height="8" rx="2" fill="#272420"/><rect x="972" y="8" width="16" height="8" rx="2" fill="#272420"/><rect x="1004" y="8" width="16" height="8" rx="2" fill="#272420"/><rect x="1036" y="8" width="16" height="8" rx="2" fill="#272420"/><rect x="1068" y="8" width="16" height="8" rx="2" fill="#272420"/><rect x="1100" y="8" width="16" height="8" rx="2" fill="#272420"/><rect x="1132" y="8" width="16" height="8" rx="2" fill="#272420"/><rect x="1164" y="8" width="16" height="8" rx="2" fill="#272420"/><rect x="1196" y="8" width="16" height="8" rx="2" fill="#272420"/><rect x="1228" y="8" width="16" height="8" rx="2" fill="#272420"/><rect x="1260" y="8" width="16" height="8" rx="2" fill="#272420"/><rect x="1292" y="8" width="16" height="8" rx="2" fill="#272420"/><rect x="1324" y="8" width="16" height="8" rx="2" fill="#272420"/><rect x="1356" y="8" width="16" height="8" rx="2" fill="#272420"/><rect x="1388" y="8" width="16" height="8" rx="2" fill="#272420"/><rect x="1420" y="8" width="16" height="8" rx="2" fill="#272420"/><rect x="1452" y="8" width="16" height="8" rx="2" fill="#272420"/><rect x="1484" y="8" width="16" height="8" rx="2" fill="#272420"/><rect x="1516" y="8" width="16" height="8" rx="2" fill="#272420"/><rect x="1548" y="8" width="16" height="8" rx="2" fill="#272420"/><rect x="1580" y="8" width="16" height="8" rx="2" fill="#272420"/><rect x="1612" y="8" width="16" height="8" rx="2" fill="#272420"/><rect x="1644" y="8" width="16" height="8" rx="2" fill="#272420"/><rect x="1676" y="8" width="16" height="8" rx="2" fill="#272420"/><rect x="1708" y="8" width="16" height="8" rx="2" fill="#272420"/><rect x="1740" y="8" width="16" height="8" rx="2" fill="#272420"/><rect x="1772" y="8" width="16" height="8" rx="2" fill="#272420"/><rect x="12" y="104" width="16" height="8" rx="2" fill="#272420"/><rect x="44" y="104" width="16" height="8" rx="2" fill="#272420"/><rect x="76" y="104" width="16" height="8" rx="2" fill="#272420"/><rect x="108" y="104" width="16" height="8" rx="2" fill="#272420"/><rect x="140" y="104" width="16" height="8" rx="2" fill="#272420"/><rect x="172" y="104" width="16" height="8" rx="2" fill="#272420"/><rect x="204" y="104" width="16" height="8" rx="2" fill="#272420"/><rect x="236" y="104" width="16" height="8" rx="2" fill="#272420"/><rect x="268" y="104" width="16" height="8" rx="2" fill="#272420"/><rect x="300" y="104" width="16" height="8" rx="2" fill="#272420"/><rect x="332" y="104" width="16" height="8" rx="2" fill="#272420"/><rect x="364" y="104" width="16" height="8" rx="2" fill="#272420"/><rect x="396" y="104" width="16" height="8" rx="2" fill="#272420"/><rect x="428" y="104" width="16" height="8" rx="2" fill="#272420"/><rect x="460" y="104" width="16" height="8" rx="2" fill="#272420"/><rect x="492" y="104" width="16" height="8" rx="2" fill="#272420"/><rect x="524" y="104" width="16" height="8" rx="2" fill="#272420"/><rect x="556" y="104" width="16" height="8" rx="2" fill="#272420"/><rect x="588" y="104" width="16" height="8" rx="2" fill="#272420"/><rect x="620" y="104" width="16" height="8" rx="2" fill="#272420"/><rect x="652" y="104" width="16" height="8" rx="2" fill="#272420"/><rect x="684" y="104" width="16" height="8" rx="2" fill="#272420"/><rect x="716" y="104" width="16" height="8" rx="2" fill="#272420"/><rect x="748" y="104" width="16" height="8" rx="2" fill="#272420"/><rect x="780" y="104" width="16" height="8" rx="2" fill="#272420"/><rect x="812" y="104" width="16" height="8" rx="2" fill="#272420"/><rect x="844" y="104" width="16" height="8" rx="2" fill="#272420"/><rect x="876" y="104" width="16" height="8" rx="2" fill="#272420"/><rect x="908" y="104" width="16" height="8" rx="2" fill="#272420"/><rect x="940" y="104" width="16" height="8" rx="2" fill="#272420"/><rect x="972" y="104" width="16" height="8" rx="2" fill="#272420"/><rect x="1004" y="104" width="16" height="8" rx="2" fill="#272420"/><rect x="1036" y="104" width="16" height="8" rx="2" fill="#272420"/><rect x="1068" y="104" width="16" height="8" rx="2" fill="#272420"/><rect x="1100" y="104" width="16" height="8" rx="2" fill="#272420"/><rect x="1132" y="104" width="16" height="8" rx="2" fill="#272420"/><rect x="1164" y="104" width="16" height="8" rx="2" fill="#272420"/><rect x="1196" y="104" width="16" height="8" rx="2" fill="#272420"/><rect x="1228" y="104" width="16" height="8" rx="2" fill="#272420"/><rect x="1260" y="104" width="16" height="8" rx="2" fill="#272420"/><rect x="1292" y="104" width="16" height="8" rx="2" fill="#272420"/><rect x="1324" y="104" width="16" height="8" rx="2" fill="#272420"/><rect x="1356" y="104" width="16" height="8" rx="2" fill="#272420"/><rect x="1388" y="104" width="16" height="8" rx="2" fill="#272420"/><rect x="1420" y="104" width="16" height="8" rx="2" fill="#272420"/><rect x="1452" y="104" width="16" height="8" rx="2" fill="#272420"/><rect x="1484" y="104" width="16" height="8" rx="2" fill="#272420"/><rect x="1516" y="104" width="16" height="8" rx="2" fill="#272420"/><rect x="1548" y="104" width="16" height="8" rx="2" fill="#272420"/><rect x="1580" y="104" width="16" height="8" rx="2" fill="#272420"/><rect x="1612" y="104" width="16" height="8" rx="2" fill="#272420"/><rect x="1644" y="104" width="16" height="8" rx="2" fill="#272420"/><rect x="1676" y="104" width="16" height="8" rx="2" fill="#272420"/><rect x="1708" y="104" width="16" height="8" rx="2" fill="#272420"/><rect x="1740" y="104" width="16" height="8" rx="2" fill="#272420"/><rect x="1772" y="104" width="16" height="8" rx="2" fill="#272420"/></g>
+    <!-- Kinetic Molten Gold Wave -->
+    <g class="wg" opacity="0.16">
+      <path d="M 0 82 Q 150 52 300 82 T 600 82 T 900 82 T 1200 82 T 1500 82 T 1800 82 L 1800 120 L 0 120 Z" fill="#F59E0B"/>
     </g>
-    <g class="w-b" opacity="0.16">
-      <path d="M 0 88 Q 150 56 300 88 T 600 88 T 900 88 T 1200 88 T 1500 88 T 1800 88 L 1800 116 L 0 116 Z" fill="#8B5CF6"/>
-    </g>
-    <g class="w-c" opacity="0.14">
-      <path d="M 0 96 Q 150 68 300 96 T 600 96 T 900 96 T 1200 96 T 1500 96 T 1800 96 L 1800 116 L 0 116 Z" fill="#C084FC"/>
-    </g>
-    <text x="36" y="48" fill="#FAFAFA" font-size="12" font-weight="600" letter-spacing="1.4" class="mono">BANOTH SIDDHARTH  //  EQUINOX SPHERE · OFC HR · THE REELS PRO · SIDDU UNFILTERED</text>
-    <text x="1164" y="48" text-anchor="end" fill="#A1A1AA" font-size="11.5" letter-spacing="1.4" class="mono">ENGINEERED FOR EXECUTION · HYDERABAD, IN</text>
+    <text x="36" y="64" fill="#FAFAFA" font-size="12" font-weight="700" letter-spacing="1.4" class="mono">BANOTH SIDDHARTH  //  EQUINOX OS · OFC HR · THE REELS PRO · SIDDU UNFILTERED</text>
+    <text x="1164" y="64" text-anchor="end" fill="#FBBF24" font-size="11.5" font-weight="700" letter-spacing="1.4" class="mono">BUILT FOR EXECUTION · HYDERABAD, IN</text>
   </g>
-  <rect x="0.5" y="0.5" width="1199" height="115" rx="14" fill="none" stroke="#27272A" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="1199" height="119" rx="14" fill="none" stroke="#2D261C" stroke-width="1"/>
 </svg>

@@ -1,207 +1,171 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-label="Banoth Siddharth — Kinetic Founder Hero Banner">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 370" width="1200" height="370" role="img" aria-label="Banoth Siddharth — Cinematic Founder Command Center">
   <defs>
-    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#050508"/>
-      <stop offset="50%" stop-color="#0B0F17"/>
-      <stop offset="100%" stop-color="#07070C"/>
+    <linearGradient id="bgObsidian" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050506"/>
+      <stop offset="50%" stop-color="#0C0B0E"/>
+      <stop offset="100%" stop-color="#050506"/>
     </linearGradient>
-    <radialGradient id="orbitGlow" cx="84%" cy="42%" r="44%">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.26"/>
-      <stop offset="45%" stop-color="#8B5CF6" stop-opacity="0.12"/>
-      <stop offset="100%" stop-color="#050508" stop-opacity="0"/>
+    <radialGradient id="goldAura" cx="50%" cy="0%" r="75%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.18"/>
+      <stop offset="55%" stop-color="#EA580C" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#050506" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="leftAura" cx="14%" cy="22%" r="38%">
-      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.16"/>
-      <stop offset="100%" stop-color="#050508" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="beamTop" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
-      <stop offset="45%" stop-color="#38BDF8" stop-opacity="1"/>
-      <stop offset="70%" stop-color="#C084FC" stop-opacity="0.9"/>
-      <stop offset="100%" stop-color="#C084FC" stop-opacity="0"/>
+    <linearGradient id="goldBeam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FBBF24" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#F97316" stop-opacity="0"/>
     </linearGradient>
-    <linearGradient id="beamBottom" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#C084FC" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.95"/>
-      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
-    </linearGradient>
-    <linearGradient id="nameUnderline" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.95"/>
-      <stop offset="100%" stop-color="#A78BFA" stop-opacity="0"/>
-    </linearGradient>
-    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
-      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#FFFFFF" stroke-opacity="0.032" stroke-width="1"/>
-    </pattern>
-    <clipPath id="cardClip">
-      <rect x="0" y="0" width="1200" height="360" rx="16"/>
-    </clipPath>
-    <clipPath id="underlineClip">
-      <rect x="48" y="156" width="530" height="4"/>
+    <clipPath id="heroClip">
+      <rect x="0" y="0" width="1200" height="370" rx="18"/>
     </clipPath>
   </defs>
   <style>
     .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif; }
     .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
 
-    @keyframes sweepRight {
-      0% { transform: translateX(-440px); }
+    @keyframes sweepGold {
+      0% { transform: translateX(-460px); }
       100% { transform: translateX(1320px); }
     }
-    @keyframes sweepLeft {
+    @keyframes sweepRev {
       0% { transform: translateX(1320px); }
-      100% { transform: translateX(-440px); }
+      100% { transform: translateX(-460px); }
     }
-    @keyframes underlineGlide {
-      0% { transform: translateX(-220px); }
-      100% { transform: translateX(620px); }
+    @keyframes recBlink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0.15; }
     }
-    @keyframes spinCW {
+    @keyframes pulseRing {
+      0% { r: 5px; opacity: 0.9; }
+      100% { r: 14px; opacity: 0; }
+    }
+    @keyframes starDrift {
+      0% { transform: translateY(20px); opacity: 0; }
+      30% { opacity: 0.85; }
+      70% { opacity: 0.55; }
+      100% { transform: translateY(-45px); opacity: 0; }
+    }
+    @keyframes spinSlow {
       from { transform: rotate(0deg); }
       to { transform: rotate(360deg); }
     }
-    @keyframes spinCCW {
-      from { transform: rotate(360deg); }
-      to { transform: rotate(0deg); }
+    @keyframes bobFloat {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-4px); }
     }
-    @keyframes radarPing {
-      0% { r: 4.5px; opacity: 0.95; }
-      100% { r: 13px; opacity: 0; }
-    }
-    @keyframes corePulse {
-      0%, 100% { r: 10px; opacity: 0.95; }
-      50% { r: 14px; opacity: 0.55; }
-    }
-    @keyframes eqBar1 { 0%,100% { height: 6px; y: 47px; } 50% { height: 14px; y: 39px; } }
-    @keyframes eqBar2 { 0%,100% { height: 13px; y: 40px; } 50% { height: 5px; y: 48px; } }
-    @keyframes eqBar3 { 0%,100% { height: 8px; y: 45px; } 50% { height: 15px; y: 38px; } }
-    @keyframes eqBar4 { 0%,100% { height: 11px; y: 42px; } 50% { height: 6px; y: 47px; } }
-    @keyframes floatParticle {
-      0% { transform: translateY(24px); opacity: 0; }
-      25% { opacity: 0.7; }
-      75% { opacity: 0.5; }
-      100% { transform: translateY(-48px); opacity: 0; }
-    }
-    @keyframes blinkCursor {
-      0%, 49% { opacity: 1; }
-      50%, 100% { opacity: 0; }
-    }
-    @keyframes breatheAura {
-      0%, 100% { opacity: 0.65; }
-      50% { opacity: 1; }
-    }
-
-    .beam-top { animation: sweepRight 4.6s cubic-bezier(0.4, 0, 0.2, 1) infinite; }
-    .beam-bot { animation: sweepLeft 5.4s cubic-bezier(0.4, 0, 0.2, 1) infinite; }
-    .ul-glide { animation: underlineGlide 3.4s ease-in-out infinite; }
-    .orbit-outer { transform-box: fill-box; transform-origin: center; animation: spinCW 22s linear infinite; }
-    .orbit-mid { transform-box: fill-box; transform-origin: center; animation: spinCCW 14s linear infinite; }
-    .orbit-inner { transform-box: fill-box; transform-origin: center; animation: spinCW 9s linear infinite; }
-    .ping { animation: radarPing 1.9s ease-out infinite; }
-    .core-p { animation: corePulse 2.4s ease-in-out infinite; }
-    .aura { animation: breatheAura 4s ease-in-out infinite; }
-    .cursor { animation: blinkCursor 1s steps(1, end) infinite; }
-    .eq1 { animation: eqBar1 0.9s ease-in-out infinite; }
-    .eq2 { animation: eqBar2 0.75s ease-in-out infinite; }
-    .eq3 { animation: eqBar3 1.05s ease-in-out infinite; }
-    .eq4 { animation: eqBar4 0.85s ease-in-out infinite; }
-    .p1 { animation: floatParticle 5.5s linear infinite; }
-    .p2 { animation: floatParticle 6.8s linear 1.4s infinite; }
-    .p3 { animation: floatParticle 4.9s linear 2.6s infinite; }
-    .p4 { animation: floatParticle 6.2s linear 0.8s infinite; }
-    .p5 { animation: floatParticle 5.8s linear 3.2s infinite; }
+    .b-top { animation: sweepGold 4.4s cubic-bezier(0.4, 0, 0.2, 1) infinite; }
+    .b-bot { animation: sweepRev 5.2s cubic-bezier(0.4, 0, 0.2, 1) infinite; }
+    .rec { animation: recBlink 1.1s steps(1, end) infinite; }
+    .pring { animation: pulseRing 2s ease-out infinite; }
+    .s1 { animation: starDrift 5.2s linear infinite; }
+    .s2 { animation: starDrift 6.4s linear 1.2s infinite; }
+    .s3 { animation: starDrift 4.8s linear 2.4s infinite; }
+    .s4 { animation: starDrift 6.0s linear 0.7s infinite; }
+    .s5 { animation: starDrift 5.6s linear 3.1s infinite; }
+    .s6 { animation: starDrift 4.5s linear 1.8s infinite; }
+    .reel-spin { transform-box: fill-box; transform-origin: center; animation: spinSlow 6s linear infinite; }
+    .bob { animation: bobFloat 3s ease-in-out infinite; }
   </style>
 
-  <g clip-path="url(#cardClip)">
-    <rect width="1200" height="360" fill="url(#bgGrad)"/>
-    <rect width="1200" height="360" fill="url(#grid)"/>
-    <rect width="1200" height="360" fill="url(#orbitGlow)" class="aura"/>
-    <rect width="1200" height="360" fill="url(#leftAura)"/>
+  <g clip-path="url(#heroClip)">
+    <rect width="1200" height="370" fill="url(#bgObsidian)"/>
+    <rect width="1200" height="370" fill="url(#goldAura)"/>
 
-    <!-- Floating Ambient Telemetry Particles -->
-    <circle cx="140" cy="210" r="1.8" fill="#38BDF8" class="p1"/>
-    <circle cx="340" cy="120" r="1.5" fill="#A78BFA" class="p2"/>
-    <circle cx="590" cy="200" r="2" fill="#38BDF8" class="p3"/>
-    <circle cx="760" cy="95" r="1.6" fill="#C084FC" class="p4"/>
-    <circle cx="880" cy="220" r="1.8" fill="#38BDF8" class="p5"/>
+    <!-- Subtle Ambient Gold & Ember Particles -->
+    <circle cx="110" cy="180" r="1.6" fill="#FBBF24" class="s1"/>
+    <circle cx="290" cy="110" r="1.4" fill="#F97316" class="s2"/>
+    <circle cx="520" cy="90" r="1.8" fill="#FBBF24" class="s3"/>
+    <circle cx="740" cy="120" r="1.5" fill="#10B981" class="s4"/>
+    <circle cx="960" cy="160" r="1.7" fill="#FF2E63" class="s5"/>
+    <circle cx="1090" cy="105" r="1.4" fill="#FBBF24" class="s6"/>
 
-    <!-- Dual Crossing Laser Beams -->
-    <rect x="0" y="0" width="1200" height="2" fill="#27272A"/>
-    <rect x="0" y="0" width="420" height="3" fill="url(#beamTop)" class="beam-top"/>
-    <rect x="0" y="357" width="420" height="3" fill="url(#beamBottom)" class="beam-bot"/>
+    <!-- Top & Bottom Molten Gold Sweeping Lasers -->
+    <rect x="0" y="0" width="1200" height="2" fill="#1F1F23"/>
+    <rect x="0" y="0" width="440" height="3" fill="url(#goldBeam)" class="b-top"/>
+    <rect x="0" y="367" width="440" height="3" fill="url(#goldBeam)" class="b-bot"/>
 
-    <!-- Top-Left Live Status Pill + Animated Equalizer -->
-    <rect x="48" y="32" width="392" height="32" rx="16" fill="#10131A" stroke="#27272A" stroke-width="1"/>
-    <circle cx="68" cy="48" r="4.5" fill="#10B981" class="ping"/>
-    <circle cx="68" cy="48" r="4.5" fill="#10B981"/>
-    <text x="84" y="52" fill="#E4E4E7" font-size="11" font-weight="600" letter-spacing="1.2" class="mono">BUILDING EQUINOX OS · INDIA → DUBAI</text>
-    <!-- Live mini equalizer bars -->
-    <rect x="402" y="45" width="3" height="8" rx="1.5" fill="#38BDF8" class="eq1"/>
-    <rect x="408" y="41" width="3" height="12" rx="1.5" fill="#818CF8" class="eq2"/>
-    <rect x="414" y="44" width="3" height="9" rx="1.5" fill="#C084FC" class="eq3"/>
-    <rect x="420" y="42" width="3" height="11" rx="1.5" fill="#38BDF8" class="eq4"/>
+    <!-- Cinema Camera Viewfinder Corner Brackets -->
+    <path d="M 28 52 L 28 28 L 52 28" fill="none" stroke="#F59E0B" stroke-width="2" stroke-opacity="0.7"/>
+    <path d="M 1148 28 L 1172 28 L 1172 52" fill="none" stroke="#F59E0B" stroke-width="2" stroke-opacity="0.7"/>
+    <path d="M 28 318 L 28 342 L 52 342" fill="none" stroke="#F59E0B" stroke-width="2" stroke-opacity="0.7"/>
+    <path d="M 1148 342 L 1172 342 L 1172 318" fill="none" stroke="#F59E0B" stroke-width="2" stroke-opacity="0.7"/>
 
-    <!-- Top-Right Telemetry Tag -->
-    <text x="1152" y="52" text-anchor="end" fill="#71717A" font-size="11" letter-spacing="1.4" class="mono">@BSIDDX  ·  HYDERABAD, IN  ·  17.3850° N</text>
+    <!-- Top-Left Live Cinema REC Pill -->
+    <rect x="56" y="40" width="212" height="30" rx="15" fill="#141112" stroke="#2D2520" stroke-width="1"/>
+    <circle cx="75" cy="55" r="4.5" fill="#FF2E63" class="rec"/>
+    <text x="90" y="59" fill="#FAFAFA" font-size="11" font-weight="700" letter-spacing="1.5" class="mono">REC  ·  FOUNDER MODE</text>
 
-    <!-- 3-Venture Kinetic Orbital Constellation (Replaces 'A' Logo) -->
-    <g transform="translate(1038, 152)">
-      <!-- Outer Gyro Ring + Satellite 1 (Cyan: Equinox OS) -->
-      <g class="orbit-outer">
-        <circle cx="0" cy="0" r="82" fill="none" stroke="#27272A" stroke-width="1"/>
-        <circle cx="0" cy="0" r="82" fill="none" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="1.6" stroke-dasharray="26 88"/>
-        <circle cx="82" cy="0" r="5" fill="#38BDF8"/>
-        <circle cx="-82" cy="0" r="2.5" fill="#38BDF8" opacity="0.5"/>
+    <!-- Top-Center Coordinates -->
+    <text x="600" y="59" text-anchor="middle" fill="#A1A1AA" font-size="11" letter-spacing="2.2" class="mono">HYDERABAD, INDIA  ·  BUILDING 0 → 1</text>
+
+    <!-- Top-Right Handle Badge -->
+    <rect x="976" y="40" width="168" height="30" rx="15" fill="#141112" stroke="#2D2520" stroke-width="1"/>
+    <circle cx="995" cy="55" r="4" fill="#10B981" class="pring"/>
+    <circle cx="995" cy="55" r="4" fill="#10B981"/>
+    <text x="1010" y="59" fill="#FBBF24" font-size="11" font-weight="700" letter-spacing="1.4" class="mono">GITHUB / @BSIDDX</text>
+
+    <!-- Center Hero Name & Tagline -->
+    <text x="600" y="148" text-anchor="middle" fill="#FAFAFA" font-size="58" font-weight="900" letter-spacing="2" class="sans">BANOTH SIDDHARTH</text>
+    <text x="600" y="186" text-anchor="middle" fill="#D4D4D8" font-size="17" font-weight="500" letter-spacing="0.6" class="sans">Architecting an AI Travel Super App  ·  Autonomous HR Agents  ·  Commercial Media Empire</text>
+
+    <!-- Gold Divider Line -->
+    <line x1="80" y1="218" x2="1120" y2="218" stroke="#272420" stroke-width="1"/>
+
+    <!-- 3 Live Animated Venture Command Cards at Bottom -->
+    <!-- Card A: Equinox OS (Gold Flight) -->
+    <g transform="translate(56, 240)">
+      <rect x="0" y="0" width="346" height="92" rx="12" fill="#0F0E11" stroke="#2D261C" stroke-width="1"/>
+      <rect x="0" y="0" width="4" height="92" rx="2" fill="#F59E0B"/>
+      <!-- Animated Mini Jet Icon -->
+      <g transform="translate(36, 46)">
+        <g class="bob">
+          <circle cx="0" cy="0" r="20" fill="#1C160B" stroke="#F59E0B" stroke-opacity="0.45"/>
+          <path d="M -9 3 L 2 0 L 9 -6 L 11 -4 L 4 3 L 7 10 L 4 11 L 0 5 L -6 8 L -8 6 L -3 2 L -9 3 Z" fill="#FBBF24"/>
+        </g>
       </g>
-      <!-- Middle Counter-Orbit Ring + Satellite 2 (Violet: OFC HR) -->
-      <g class="orbit-mid">
-        <circle cx="0" cy="0" r="58" fill="none" stroke="#3F3F46" stroke-width="1" stroke-dasharray="4 6"/>
-        <circle cx="0" cy="0" r="58" fill="none" stroke="#A78BFA" stroke-opacity="0.65" stroke-width="1.6" stroke-dasharray="22 72"/>
-        <circle cx="0" cy="-58" r="4.8" fill="#A78BFA"/>
+      <text x="72" y="34" fill="#FBBF24" font-size="10.5" font-weight="700" letter-spacing="1.4" class="mono">01 · SUPER APP</text>
+      <text x="72" y="56" fill="#FAFAFA" font-size="16" font-weight="700" class="sans">Equinox OS</text>
+      <text x="72" y="75" fill="#A1A1AA" font-size="11.5" class="sans">Flights · Tours · Stays · India → Dubai</text>
+    </g>
+
+    <!-- Card B: OFC HR (Emerald AI Agents) -->
+    <g transform="translate(427, 240)">
+      <rect x="0" y="0" width="346" height="92" rx="12" fill="#0F0E11" stroke="#182C25" stroke-width="1"/>
+      <rect x="0" y="0" width="4" height="92" rx="2" fill="#10B981"/>
+      <!-- Animated Mini Neural Node Icon -->
+      <g transform="translate(36, 46)">
+        <circle cx="0" cy="0" r="20" fill="#0A1E17" stroke="#10B981" stroke-opacity="0.45"/>
+        <circle cx="0" cy="0" r="5" fill="#10B981"/>
+        <circle cx="-9" cy="-7" r="2.5" fill="#34D399"/>
+        <circle cx="9" cy="-7" r="2.5" fill="#34D399"/>
+        <circle cx="0" cy="10" r="2.5" fill="#34D399"/>
+        <line x1="0" y1="0" x2="-9" y2="-7" stroke="#10B981" stroke-width="1.2"/>
+        <line x1="0" y1="0" x2="9" y2="-7" stroke="#10B981" stroke-width="1.2"/>
+        <line x1="0" y1="0" x2="0" y2="10" stroke="#10B981" stroke-width="1.2"/>
       </g>
-      <!-- Inner Fast Ring + Satellite 3 (Magenta: The Reels Pro) -->
-      <g class="orbit-inner">
-        <circle cx="0" cy="0" r="35" fill="none" stroke="#27272A" stroke-width="1"/>
-        <circle cx="0" cy="0" r="35" fill="none" stroke="#C084FC" stroke-opacity="0.7" stroke-width="1.5" stroke-dasharray="14 48"/>
-        <circle cx="0" cy="35" r="4.2" fill="#C084FC"/>
+      <text x="72" y="34" fill="#34D399" font-size="10.5" font-weight="700" letter-spacing="1.4" class="mono">02 · AUTONOMOUS HR</text>
+      <text x="72" y="56" fill="#FAFAFA" font-size="16" font-weight="700" class="sans">OFC HR</text>
+      <text x="72" y="75" fill="#A1A1AA" font-size="11.5" class="sans">6–7 AI Agents Replacing Legacy HR</text>
+    </g>
+
+    <!-- Card C: The Reels Pro & Siddu Unfiltered (Crimson Cinema Reel) -->
+    <g transform="translate(798, 240)">
+      <rect x="0" y="0" width="346" height="92" rx="12" fill="#0F0E11" stroke="#2F1821" stroke-width="1"/>
+      <rect x="0" y="0" width="4" height="92" rx="2" fill="#FF2E63"/>
+      <!-- Spinning Cinema Reel Icon -->
+      <g transform="translate(36, 46)">
+        <circle cx="0" cy="0" r="20" fill="#210B12" stroke="#FF2E63" stroke-opacity="0.45"/>
+        <g class="reel-spin">
+          <circle cx="0" cy="0" r="11" fill="none" stroke="#FF2E63" stroke-width="1.8"/>
+          <circle cx="0" cy="-5.5" r="2" fill="#FAFAFA"/>
+          <circle cx="5.2" cy="3" r="2" fill="#FAFAFA"/>
+          <circle cx="-5.2" cy="3" r="2" fill="#FAFAFA"/>
+        </g>
       </g>
-      <!-- Central Pulsing Reactor Core (Pure Geometry, Zero Letters) -->
-      <circle cx="0" cy="0" r="18" fill="#0D1117" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1"/>
-      <circle cx="0" cy="0" r="10" fill="#38BDF8" opacity="0.25" class="core-p"/>
-      <circle cx="0" cy="0" r="5" fill="#FAFAFA"/>
-    </g>
-
-    <!-- Main Display Name + Blinking Cursor + Sweeping Neon Underline -->
-    <text x="48" y="146" fill="#FAFAFA" font-size="52" font-weight="800" letter-spacing="-1.2" class="sans">BANOTH SIDDHARTH</text>
-    <rect x="582" y="106" width="4" height="42" rx="2" fill="#38BDF8" class="cursor"/>
-    <rect x="48" y="157" width="530" height="1.5" fill="#27272A"/>
-    <g clip-path="url(#underlineClip)">
-      <rect x="48" y="156" width="200" height="3" fill="url(#nameUnderline)" class="ul-glide"/>
-    </g>
-
-    <text x="48" y="192" fill="#A1A1AA" font-size="18.5" font-weight="400" letter-spacing="0.2" class="sans">Founder &amp; Product Architect  ·  AI Super Apps  ·  Multi-Agent Systems  ·  Owned Distribution</text>
-
-    <!-- Hairline Divider -->
-    <line x1="48" y1="234" x2="1152" y2="234" stroke="#27272A" stroke-width="1"/>
-
-    <!-- Bottom Founder Pillars -->
-    <g transform="translate(48, 270)">
-      <text x="0" y="0" fill="#38BDF8" font-size="11" font-weight="700" letter-spacing="1.4" class="mono">01 // EQUINOX SPHERE</text>
-      <text x="0" y="24" fill="#FAFAFA" font-size="14.5" font-weight="600" class="sans">Global Travel Orchestration OS</text>
-      <text x="0" y="44" fill="#71717A" font-size="12" class="sans">B2C-first AI Super App · India → Dubai</text>
-    </g>
-
-    <g transform="translate(430, 270)">
-      <text x="0" y="0" fill="#A78BFA" font-size="11" font-weight="700" letter-spacing="1.4" class="mono">02 // OFC HR</text>
-      <text x="0" y="24" fill="#FAFAFA" font-size="14.5" font-weight="600" class="sans">Enterprise AI HR Platform</text>
-      <text x="0" y="44" fill="#71717A" font-size="12" class="sans">API-first · 6–7 Autonomous Agents</text>
-    </g>
-
-    <g transform="translate(812, 270)">
-      <text x="0" y="0" fill="#C084FC" font-size="11" font-weight="700" letter-spacing="1.4" class="mono">03 // THE REELS PRO &amp; MEDIA</text>
-      <text x="0" y="24" fill="#FAFAFA" font-size="14.5" font-weight="600" class="sans">Commercial Studio &amp; Siddu Unfiltered</text>
-      <text x="0" y="44" fill="#71717A" font-size="12" class="sans">Automotive Production · Owned Media</text>
+      <text x="72" y="34" fill="#FF2E63" font-size="10.5" font-weight="700" letter-spacing="1.4" class="mono">03 · MEDIA &amp; BRAND</text>
+      <text x="72" y="56" fill="#FAFAFA" font-size="16" font-weight="700" class="sans">The Reels Pro &amp; Siddu Unfiltered</text>
+      <text x="72" y="75" fill="#A1A1AA" font-size="11.5" class="sans">Commercial Reels · @the.reelspro</text>
     </g>
   </g>
-  <rect x="0.5" y="0.5" width="1199" height="359" rx="16" fill="none" stroke="#27272A" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="1199" height="369" rx="18" fill="none" stroke="#2A2622" stroke-width="1"/>
 </svg>
