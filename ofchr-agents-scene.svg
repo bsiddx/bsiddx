@@ -42,7 +42,7 @@
     <rect width="1200" height="330" fill="url(#emAura)"/>
 
     <!-- Header -->
-    <text x="36" y="38" fill="#34D399" font-size="11" font-weight="700" letter-spacing="1.8" class="mono">SCENE 02 // OFC HR · MULTI-AGENT ENTERPRISE AI</text>
+    <text x="36" y="38" fill="#34D399" font-size="11" font-weight="700" letter-spacing="1.8" class="mono"> OFC HR · MULTI-AGENT ENTERPRISE AI</text>
     <text x="36" y="70" fill="#FAFAFA" font-size="28" font-weight="800" class="sans">Autonomous AI Agents Replacing Legacy HR</text>
 
     <!-- Multi-Agent Neural Network Diagram (Left/Center) -->
