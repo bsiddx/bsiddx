@@ -28,7 +28,7 @@
 
 <br/>
 
-### `01 // EQUINOX OS — TRAVEL SUPER APP (INDIA → DUBAI)`
+### `01 EQUINOX OS — TRAVEL SUPER APP (INDIA → DUBAI)`
 
 <div align="center">
   <img src="./equinox-flight-scene.svg" alt="Equinox OS — Animated India to Dubai Flight and Travel Super App" width="100%" />
@@ -36,7 +36,7 @@
 
 <br/>
 
-### `02 // OFC HR — AUTONOMOUS AI AGENTS REPLACING LEGACY HR`
+### `02 OFC HR — AUTONOMOUS AI AGENTS REPLACING LEGACY HR`
 
 <div align="center">
   <img src="./ofchr-agents-scene.svg" alt="OFC HR — Animated Multi-Agent AI Workforce Engine" width="100%" />
@@ -44,7 +44,7 @@
 
 <br/>
 
-### `03 // THE REELS PRO & SIDDU UNFILTERED — PRODUCTION × DISTRIBUTION`
+### `03 THE REELS PRO & SIDDU UNFILTERED — PRODUCTION × DISTRIBUTION`
 
 <div align="center">
   <img src="./reelspro-studio-scene.svg" alt="The Reels Pro and Siddu Unfiltered — Animated Cinema Shoot and Viral Upload Studio" width="100%" />
@@ -52,7 +52,7 @@
 
 <br/>
 
-### `04 // ARCHITECTURE & BUILD STACK`
+### `04 ARCHITECTURE & BUILD STACK`
 
 | Layer | Technologies & Supply Infrastructure |
 | :--- | :--- |
@@ -60,11 +60,11 @@
 | **Data & Offline-First Storage** | `PostgreSQL` · `Supabase` · `PostGIS` · `SQLite` |
 | **AI & Optimization Architecture** | `6–7 Autonomous HR Agents` · `OR-Tools Auto-Scheduling` · `Zero-Hallucination Grounded AI` |
 | **Travel & Enterprise APIs** | `Duffel` · `RateHawk` · `Airalo` · `Welcome Pickups` · `Klook` |
-| **Cinema & Commercial Production** | `Google Flow (Veo)` · `CapCut Pro` · `9:16 Vertical Production` · `Git & GitHub` |
+| **Cinema & Commercial Production** | `Google Flow (Veo)` · `CapCut Pro` · `9:16 Vertical Production` · `Git & GitHub` . `After Effects`|
 
 <br/>
 
-### `05 // GITHUB TELEMETRY`
+### `05 GITHUB TELEMETRY`
 
 <div align="center">
   <img height="168" src="https://github-readme-stats.vercel.app/api?username=bsiddx&show_icons=true&hide_border=true&bg_color=0A090B&title_color=FBBF24&icon_color=F59E0B&text_color=D4D4D8&border_radius=12" alt="GitHub Stats" />
@@ -73,7 +73,7 @@
 
 <br/>
 
-### `06 // COLLABORATE`
+### `06 COLLABORATE`
 
 Building something ambitious in **AI agents, travel tech, or high-velocity consumer products**—or looking to collaborate on commercial production? Reach out directly:
 
