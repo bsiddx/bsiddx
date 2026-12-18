@@ -13,7 +13,7 @@
     <img src="https://img.shields.io/badge/THE_REELS_PRO-thereelspro.com-09090B?style=for-the-badge&logo=vercel&logoColor=white&labelColor=18181B" alt="The Reels Pro" />
   </a>
   <a href="https://instagram.com/the.reelspro">
-    <img src="https://img.shields.io/badge/REELS_PRO_IG-@the.reelspro-09090B?style=for-the-badge&logo=instagram&logoColor=99499C&labelColor=18181B" alt="The Reels Pro Instagram" />
+    <img src="https://img.shields.io/badge/@the.reelspro-09090B?style=for-the-badge&logo=instagram&logoColor=99499C&labelColor=18181B" alt="The Reels Pro Instagram" />
   </a>
   <a href="https://www.linkedin.com/in/banoth-siddharth-b94aa1237/">
     <img src="https://img.shields.io/badge/LINKEDIN-Banoth_Siddharth-09090B?style=for-the-badge&logo=linkedin&logoColor=38BDF8&labelColor=18181B" alt="LinkedIn" />
@@ -34,7 +34,7 @@
 
 <br/>
 
-### `01 // THE THESIS`
+### `01 THE THESIS`
 
 I build **AI-native products, multi-agent systems, and commercial media engines** out of Hyderabad, India.
 
@@ -47,7 +47,7 @@ Most software stops at search or chatbots. My work focuses on **orchestration**�
 
 <br/>
 
-### `02 // ACTIVE VENTURES`
+### `02 ACTIVE VENTURES`
 
 <div align="center">
   <img src="./ventures-grid.svg" alt="Active Ventures — Equinox Sphere, OFC HR, The Reels Pro, Siddu Unfiltered" width="100%" />
@@ -55,7 +55,7 @@ Most software stops at search or chatbots. My work focuses on **orchestration**�
 
 <br/>
 
-### `03 // FOUNDER OPERATING SYSTEM`
+### `03 FOUNDER OPERATING SYSTEM`
 
 <div align="center">
   <img src="./founder-os.svg" alt="Founder Operating System" width="100%" />
@@ -63,7 +63,7 @@ Most software stops at search or chatbots. My work focuses on **orchestration**�
 
 <br/>
 
-### `04 // ARCHITECTURE & BUILD STACK`
+### `04 ARCHITECTURE & BUILD STACK`
 
 | Layer | Technologies & Supply Infrastructure |
 | :--- | :--- |
@@ -71,11 +71,11 @@ Most software stops at search or chatbots. My work focuses on **orchestration**�
 | **Data & Offline-First Storage** | `PostgreSQL` · `Supabase` · `PostGIS` · `SQLite` |
 | **AI & Optimization Architecture** | `Multi-Agent Workflows` · `OR-Tools Auto-Scheduling` · `Zero-Hallucination Grounded AI` |
 | **Travel & Enterprise APIs** | `Duffel` · `RateHawk` · `Airalo` · `Welcome Pickups` · `Klook` |
-| **Workflow & Media Production** | `Git & GitHub` · `VS Code` · `Google Flow (Veo)` · `CapCut Pro` |
+| **Workflow & Media Production** | `Git & GitHub` · `VS Code` · `Google Flow (Veo)` · `CapCut Pro` . `After Effects`|
 
 <br/>
 
-### `05 // GITHUB TELEMETRY`
+### `05 GITHUB TELEMETRY`
 
 <div align="center">
   <img height="168" src="https://github-readme-stats.vercel.app/api?username=bsiddx&show_icons=true&hide_border=true&bg_color=0B0F17&title_color=FAFAFA&icon_color=38BDF8&text_color=A1A1AA&border_radius=12" alt="GitHub Stats" />
@@ -84,13 +84,7 @@ Most software stops at search or chatbots. My work focuses on **orchestration**�
 
 <br/>
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=bsiddx&bg_color=0B0F17&color=A1A1AA&line=38BDF8&point=C084FC&area=true&area_color=38BDF8&hide_border=true&radius=12" alt="Contribution Activity Graph" width="100%" />
-</div>
-
-<br/>
-
-### `06 // COLLABORATE`
+### `06 COLLABORATE`
 
 Building something ambitious in **AI agents, travel tech, or high-velocity consumer products**—or looking to collaborate on commercial production? Reach out directly:
 
